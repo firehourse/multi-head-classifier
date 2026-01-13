@@ -1,0 +1,22 @@
+{
+    "active_tasks": [
+        "task_a",
+        "task_b"
+    ],
+    "current_train_task": "task_b",
+    "image_processing": {
+        "target_size": 224,
+        "classes": [
+            "logo",
+            "no_logo"
+        ]
+    },
+    "training": {
+        "batch_size": 16,
+        "epochs_stage1": 30,
+        "epochs_stage2": 20,
+        "patience": 7,
+        "lr_fc": 0.001,
+        "lr_layer4": 0.0001
+    }
+}
